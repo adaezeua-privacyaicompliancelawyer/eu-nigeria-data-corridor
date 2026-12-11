@@ -2,11 +2,11 @@
 
 **[Read the full advisory note (PDF, 20 pages)](EU-Nigeria-Data-Corridor.pdf)**
 
-**The problem.** A Dublin outsourced-DPO consultancy is asked to act as data protection officer for a Lagos payments and lending company with an Irish remittance subsidiary, and to advise the group on six personal data flows between Nigeria and the EEA.
+**The problem -** A Dublin outsourced-DPO consultancy is asked to act as data protection officer for a Lagos payments and lending company with an Irish remittance subsidiary, and to advise the group on six personal data flows between Nigeria and the EEA.
 
-**The conclusion.** The engagement can proceed, but not on standard terms. None of the four flows running out of Nigeria has a valid legal basis today, one may become prohibited outright under the Central Bank of Nigeria's data localisation rules, and the inbound flows need re-papering and supplementary measures.
+**Conclusion -** The engagement can proceed, but not on standard terms. None of the four flows running out of Nigeria has a valid legal basis today, one may become prohibited outright under the Central Bank of Nigeria's data localisation rules, and the inbound flows need re-papering and supplementary measures.
 
-**The law applied.** GDPR Chapter V and *Schrems II*; Part VIII of the Nigeria Data Protection Act 2023; the NDPA General Application and Implementation Directive (GAID) 2025, including Schedule 5; and CBN Circular PSS/DIR/PUB/CIR/001/004 on payment data localisation.
+**Applied/Applicable Laws -** GDPR Chapter V and *Schrems II*; Part VIII of the Nigeria Data Protection Act 2023; the NDPA General Application and Implementation Directive (GAID) 2025, including Schedule 5; and CBN Circular PSS/DIR/PUB/CIR/001/004 on payment data localisation.
 
 ## Position as of December 2026
 
